@@ -29,7 +29,7 @@ Only you. We hold no keys and no funds. Before your wallet opens, the page check
 - The plan beats three common tricks. An expert has more, and few users make anyone easier to find.
 - This browser remembers both wallets until you press "Forget it on this device".
 
-New Keys moves $10 to $500 of USDT at a time on BNB Smart Chain.
+New Keys moves $5 to $500 of USDT at a time on BNB Smart Chain.
 
 ## Run it
 

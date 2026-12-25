@@ -19,7 +19,7 @@ export const same = (a: string, b: string) => a.trim().toLowerCase() === b.trim(
 
 // ---- the plan ----
 export const SIZES = [1000000, 500000, 200000, 100000, 50000, 20000, 10000, 5000, 2000, 1000, 500, 200, 100] as const; // cents
-export const MIN = 800, MAX_BOXES = 6, HOUR = 3_600_000;
+export const MIN = 300, MAX_BOXES = 6, HOUR = 3_600_000;
 export type Move = { cents: number; at: number };
 export type Plan = { boxes: Move[]; left: number };
 export type Rand = () => number;

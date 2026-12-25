@@ -1,7 +1,7 @@
 import { h, render, Fragment, type ComponentChildren } from "preact"; import { useEffect, useLayoutEffect, useRef, useState } from "preact/hooks";
 import { Landing, usd } from "./landing"; import { House as Art, Van, type Tag } from "./art"; import { checkAddress, plan, same, snoop, withGas, type Move, type Plan } from "./move"; import { look, type House } from "./look";
 import { brief, CENT, excuse, GAS, Mover, MOST, Say, type Eth } from "./mover"; import { forget, load, reminders, save, type Box, type Rec } from "./record";
-const LEAST = 1000, WHY = { shape: "That isn't a full wallet address. It starts with 0x and has 42 characters.", typo: "One of the letters is wrong. Copy the address again rather than typing it.", zero: "That address belongs to nobody. Money sent there is lost." } as const;
+const LEAST = 500, WHY = { shape: "That isn't a full wallet address. It starts with 0x and has 42 characters.", typo: "One of the letters is wrong. Copy the address again rather than typing it.", zero: "That address belongs to nobody. Money sent there is lost." } as const;
 const qty = (n: number) => n >= 1000 ? Math.floor(n).toLocaleString("en-US") : n >= 1 ? (Math.floor(n * 100) / 100).toString() : n < 0.0001 ? "under 0.0001" : (Math.floor(n * 1e4) / 1e4).toString();
 const tagsOf = (x: House): Tag[] => x.items.slice(0, 4).map((i) => ({ name: i.name, value: i.cents === null ? qty(i.amount) : usd(i.cents) }));
 const when = (t: number) => new Date(t).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" });
