@@ -58,3 +58,4 @@ label{display:block;font-weight:700;margin-bottom:8px}input{width:100%;border:3p
 .door{color:var(--ink)}
 .door.busy{display:flex;align-items:center;gap:18px;padding:30px}.door.busy h2{margin:0;font-size:26px}.door.busy i{flex:none;width:34px;height:34px;border-radius:50%;border:5px solid currentColor;border-right-color:transparent;animation:doorspin .8s linear infinite}@keyframes doorspin{to{transform:rotate(1turn)}}
 .logo{display:inline-flex;align-items:center;gap:.34em}.mark{height:1.5em;width:auto;flex:none;overflow:visible}
+@media(max-width:380px){.app .logo .mark{display:none}.app .steps span{display:none}}
