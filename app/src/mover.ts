@@ -9,7 +9,7 @@ const NEAR_KEY = typeof __KEY__ === "string" ? __KEY__ : "reYaWhvwu8Jzo3WUM3zhn6
 export class Say extends Error {}
 export type Net = (url: string, init?: RequestInit) => Promise<Response>;
 export type Eth = { request(a: { method: string; params?: unknown[] }): Promise<any>; on?(e: string, f: () => void): void };
-type Obj = Record<string, any>;
+type Obj = Record<string, any>; const DOORWORDS = "We couldn't open your wallet app. Check your connection, or turn off your ad blocker for this site, then try again.";
 
 // ---- NEAR's signature on a quote ----
 const stable = (v: unknown): string => Array.isArray(v) ? `[${v.map(stable).join()}]` : v && typeof v === "object" ? `{${Object.keys(v).filter((k) => (v as Obj)[k] !== undefined).sort().map((k) => JSON.stringify(k) + ":" + stable((v as Obj)[k])).join()}}` : JSON.stringify(v);
@@ -120,4 +120,4 @@ export class Mover {
   }
 }
 export const brief = (a: string) => a.slice(0, 6) + "\u2060…\u2060" + a.slice(-4);
-export const excuse = (e: any) => e instanceof Say ? e.message : e?.code === 4001 || /reject|denied|cancel/i.test(String(e?.message)) ? "You cancelled it in your wallet. Nothing has moved." : e?.code === -32002 ? "Your wallet is already waiting for you. Open it." : "Your wallet didn't finish. Open it, check, and try again.";
+export const excuse = (e: any) => e instanceof Say ? e.message : e?.signin ? DOORWORDS : e?.code === 4001 || /reject|denied|cancel/i.test(String(e?.message)) ? "You cancelled it in your wallet. Nothing has moved." : e?.code === -32002 ? "Your wallet is already waiting for you. Open it." : "Your wallet didn't finish. Open it, check, and try again.";

@@ -109,7 +109,7 @@
     };
   }
   function N(t3, r3, i3, f3, u3, o3, e3, l3, c3, a3) {
-    var s3, p3, v3, w2, d3, k3, b, m3, M, C3, j2, H2, I3, q, A4, O3, P4, T2, N4 = r3.type;
+    var s3, p3, v3, w2, d3, k3, b, m3, M, C3, j2, H2, I3, q2, A4, O3, P4, T2, N4 = r3.type;
     if (r3.constructor !== h) return null;
     128 & i3.__u && (c3 = 32 & i3.__u, s3 = i3.__c.__z) && (r3.__u |= c3, p3 = o3 = [], s3.nodeType == 8 ? l3 = V(s3, o3) : o3.push(s3), l3 = o3[0] || l3), (s3 = n.__b) && s3(r3);
     n: if (typeof N4 == "function") {
@@ -130,9 +130,9 @@
         do
           w2.__g &= -9, H2 && H2(r3), s3 = w2.render(w2.props, w2.state = w2.__s, w2.context);
         while (8 & w2.__g && --I3);
-        M && (y.push.apply(w2.__h, w2.__k), w2.__k = []), w2.state = w2.__s, w2.getChildContext && (f3 = _({}, f3, w2.getChildContext())), M && i3.__c && w2.getSnapshotBeforeUpdate && (b = w2.getSnapshotBeforeUpdate(d3, k3)), q = s3 && s3.type === $ && s3.key == null ? s3.props.children : s3, m3.__P && (s3 = l3, u3 = (t3 = m3.__P).namespaceURI, c3 = o3 = null, i3.props && i3.props.__P != t3 && (i3.__k.some(function(n2) {
+        M && (y.push.apply(w2.__h, w2.__k), w2.__k = []), w2.state = w2.__s, w2.getChildContext && (f3 = _({}, f3, w2.getChildContext())), M && i3.__c && w2.getSnapshotBeforeUpdate && (b = w2.getSnapshotBeforeUpdate(d3, k3)), q2 = s3 && s3.type === $ && s3.key == null ? s3.props.children : s3, m3.__P && (s3 = l3, u3 = (t3 = m3.__P).namespaceURI, c3 = o3 = null, i3.props && i3.props.__P != t3 && (i3.__k.some(function(n2) {
           n2 && F(n2, n2);
-        }), i3.__k = null), l3 = i3.__k && S(i3, 0)), l3 = L(t3, q, r3, i3, f3, u3, o3, e3, l3, c3, a3), m3.__P && (r3.__e = null, l3 = s3), r3.__u &= -161, p3 && p3.some(g), w2.__h.length && e3.push(w2), 1 & w2.__g && (w2.__g &= -4);
+        }), i3.__k = null), l3 = i3.__k && S(i3, 0)), l3 = L(t3, q2, r3, i3, f3, u3, o3, e3, l3, c3, a3), m3.__P && (r3.__e = null, l3 = s3), r3.__u &= -161, p3 && p3.some(g), w2.__h.length && e3.push(w2), 1 & w2.__g && (w2.__g &= -4);
       } catch (t4) {
         if (e3.length = v3, r3.__v = null, c3 || o3) if (t4 && t4.then) {
           if (r3.__u |= 128 | c3, o3) {
@@ -854,7 +854,7 @@
       throw new Error("invert: expected modulus > 1, got " + modulo);
     let a3 = mod(number, modulo), b = modulo, x3 = 0n, u3 = 1n;
     for (; a3 !== 0n; ) {
-      let q = b / a3, r3 = b - a3 * q, m3 = x3 - u3 * q;
+      let q2 = b / a3, r3 = b - a3 * q2, m3 = x3 - u3 * q2;
       b = a3, a3 = r3, x3 = u3, u3 = m3;
     }
     if (b !== 1n)
@@ -1584,8 +1584,8 @@
       for (; pos < nlimbs; ) {
         let carry = 0;
         for (let i3 = pos; i3 < nlimbs; i3++) {
-          let cur = carry * 65536 + limbs[i3], q = Math.floor(cur / GROUP);
-          carry = cur - q * GROUP, limbs[i3] = q, q === 0 && i3 === pos && pos++;
+          let cur = carry * 65536 + limbs[i3], q2 = Math.floor(cur / GROUP);
+          carry = cur - q2 * GROUP, limbs[i3] = q2, q2 === 0 && i3 === pos && pos++;
         }
         groups.push(carry);
       }
@@ -1678,12 +1678,12 @@
   // src/mover.ts
   hashes.sha512 = sha512;
   var USDT = "0x55d398326f99059ff775485246999027b3197955", IN = `nep141:bnb-${USDT}.omdep.near`, BNB = "nep141:bnb.omdep.near", CENT = 10n ** 16n, GAS = 200, MOST = 5e4, PRIVATE = new RegExp(`^(imt:[0-9a-f]{64}:)?${IN.replace(/\./g, "\\.")}$`), NEAR_KEY = "reYaWhvwu8Jzo3WUM3zhn6VrhuMEF4eADL17qtRVifc", MAGIC = "5628f6c600", utf = new TextEncoder(), Say = class extends Error {
-  }, stable = (v3) => Array.isArray(v3) ? `[${v3.map(stable).join()}]` : v3 && typeof v3 == "object" ? `{${Object.keys(v3).filter((k3) => v3[k3] !== void 0).sort().map((k3) => JSON.stringify(k3) + ":" + stable(v3[k3])).join()}}` : JSON.stringify(v3);
+  }, DOORWORDS = "We couldn't open your wallet app. Check your connection, or turn off your ad blocker for this site, then try again.", stable = (v3) => Array.isArray(v3) ? `[${v3.map(stable).join()}]` : v3 && typeof v3 == "object" ? `{${Object.keys(v3).filter((k3) => v3[k3] !== void 0).sort().map((k3) => JSON.stringify(k3) + ":" + stable(v3[k3])).join()}}` : JSON.stringify(v3);
   function genuine(r3) {
     try {
-      let q = r3.quoteRequest, o3 = r3.quote, s3 = {};
-      for (let k3 of ["dry", "swapType", "slippageTolerance", "originAsset", "depositType", "destinationAsset", "amount", "refundTo", "refundType", "recipient", "recipientType", "deadline"]) s3[k3] = q[k3];
-      for (let k3 of ["quoteWaitingTimeMs", "referral", "virtualChainRecipient", "virtualChainRefundRecipient", "customRecipientMsg"]) s3[k3] = q[k3] || void 0;
+      let q2 = r3.quoteRequest, o3 = r3.quote, s3 = {};
+      for (let k3 of ["dry", "swapType", "slippageTolerance", "originAsset", "depositType", "destinationAsset", "amount", "refundTo", "refundType", "recipient", "recipientType", "deadline"]) s3[k3] = q2[k3];
+      for (let k3 of ["quoteWaitingTimeMs", "referral", "virtualChainRecipient", "virtualChainRefundRecipient", "customRecipientMsg"]) s3[k3] = q2[k3] || void 0;
       for (let k3 of ["amountIn", "amountInFormatted", "amountInUsd", "minAmountIn", "amountOut", "amountOutFormatted", "amountOutUsd", "minAmountOut"]) s3[k3] = o3[k3];
       for (let k3 of ["depositAddress", "depositMemo", "deadline", "timeWhenInactive", "timeEstimate", "refundFee", "withdrawFee"]) o3[k3] && (s3[k3] = o3[k3]);
       return s3.timestamp = r3.timestamp, verify(base58.decode(String(r3.signature).replace(/^ed25519:/, "")), utf.encode(base58.encode(sha256(utf.encode(stable(s3))))), base58.decode(NEAR_KEY));
@@ -1694,11 +1694,11 @@
   function check(r3, kind, old, to, units, now = Date.now()) {
     let no = (why) => {
       throw new Say(`We stopped. ${why} Nothing has moved.`);
-    }, q = r3?.quoteRequest, o3 = r3?.quote;
-    if (!q || !o3 || !genuine(r3)) return no("The answer wasn't signed by NEAR Intents.");
+    }, q2 = r3?.quoteRequest, o3 = r3?.quote;
+    if (!q2 || !o3 || !genuine(r3)) return no("The answer wasn't signed by NEAR Intents.");
     let priv = "CONFIDENTIAL_INTENTS", want = kind === "in" ? { swapType: "EXACT_INPUT", depositType: "ORIGIN_CHAIN", refundType: "ORIGIN_CHAIN", recipientType: priv, recipient: old, destinationAsset: IN } : { swapType: kind === "out" ? "EXACT_OUTPUT" : "EXACT_INPUT", depositType: priv, refundType: priv, recipientType: "DESTINATION_CHAIN", recipient: to, destinationAsset: kind === "gas" ? BNB : IN };
-    for (let [k3, v3] of Object.entries({ ...want, dry: !1, originAsset: IN, refundTo: old, amount: String(units), confidentiality: "advanced" })) if (q[k3] !== v3) return no("The answer didn't match what you asked for.");
-    if (q.appFees?.length || q.customRecipientMsg || q.virtualChainRecipient || q.virtualChainRefundRecipient || o3.depositMemo) return no("The answer had something extra in it.");
+    for (let [k3, v3] of Object.entries({ ...want, dry: !1, originAsset: IN, refundTo: old, amount: String(units), confidentiality: "advanced" })) if (q2[k3] !== v3) return no("The answer didn't match what you asked for.");
+    if (q2.appFees?.length || q2.customRecipientMsg || q2.virtualChainRecipient || q2.virtualChainRefundRecipient || o3.depositMemo) return no("The answer had something extra in it.");
     let n2 = (v3) => typeof v3 == "string" && /^[0-9]{1,30}$/.test(v3) ? BigInt(v3) : no("An amount didn't make sense."), pay = n2(o3.amountIn), gets = n2(o3.minAmountOut), extra = units / 100n + CENT * 30n;
     if ((kind === "out" ? pay < units || pay > units + extra || gets < units : pay !== units) || (kind === "in" || kind === "rest") && gets + extra < units) return no("The fee was too high.");
     if (kind === "gas" && !(Number(o3.amountOutUsd) > Number(o3.amountInUsd) * 0.9 && gets > 0n)) return no("The BNB price was off.");
@@ -1840,7 +1840,7 @@
       }
       throw new Say("NEAR Intents couldn't show your private balance. Your money is safe there. Try again in a minute.");
     }
-  }, brief = (a3) => a3.slice(0, 6) + "\u2060\u2026\u2060" + a3.slice(-4), excuse = (e3) => e3 instanceof Say ? e3.message : e3?.code === 4001 || /reject|denied|cancel/i.test(String(e3?.message)) ? "You cancelled it in your wallet. Nothing has moved." : e3?.code === -32002 ? "Your wallet is already waiting for you. Open it." : "Your wallet didn't finish. Open it, check, and try again.";
+  }, brief = (a3) => a3.slice(0, 6) + "\u2060\u2026\u2060" + a3.slice(-4), excuse = (e3) => e3 instanceof Say ? e3.message : e3?.signin ? DOORWORDS : e3?.code === 4001 || /reject|denied|cancel/i.test(String(e3?.message)) ? "You cancelled it in your wallet. Nothing has moved." : e3?.code === -32002 ? "Your wallet is already waiting for you. Open it." : "Your wallet didn't finish. Open it, check, and try again.";
 
   // src/record.ts
   var KEY = "newkeys.move", A3 = /^0x[0-9a-f]{40}$/;
@@ -1872,8 +1872,74 @@
 `);
   }
 
+  // src/signin/door.ts
+  var KEY2 = "door", q = new URLSearchParams(location.search), returning = q.has("privy_oauth_code") && q.has("privy_oauth_state");
+  if (returning) try {
+    let h3 = sessionStorage.getItem("door.hash");
+    h3 && !location.hash && history.replaceState(null, "", location.pathname + location.search + h3);
+  } catch {
+  }
+  var own = () => window.ethereum, note = (v3) => {
+    try {
+      v3 ? localStorage.setItem(KEY2, v3) : localStorage.removeItem(KEY2);
+    } catch {
+    }
+  }, byEmail = () => {
+    try {
+      return localStorage.getItem(KEY2) === "email";
+    } catch {
+      return !1;
+    }
+  }, load2 = () => import("./signin/kit.js"), closed = () => Object.assign(new Error("closed"), { code: 4001, closed: !0 });
+  function ask(l3) {
+    return new Promise((ok, bad) => {
+      let d3 = document.createElement("dialog"), add = (tag, cls, text, go) => {
+        let n2 = document.createElement(tag);
+        return n2.className = cls, n2.textContent = text, go && (n2.type = "button", n2.onclick = () => {
+          if (go === "x")
+            return d3.close(), bad(closed());
+          go === "wallet" && d3.close(), ok(go);
+        }), d3.append(n2), n2;
+      };
+      d3.className = "door", add("button", "doorx", "\xD7", "x").setAttribute("aria-label", "Close");
+      let h3 = add("h2", "", l3.title);
+      h3.id = "door-t", d3.setAttribute("aria-labelledby", "door-t"), add("p", "", l3.line), add("button", "btn doorgo", "Continue with email or Google", "email"), add("button", "btn doorwallet", "I have a crypto wallet", own() ? "wallet" : "phone"), own() && add("button", "doorphone", "It's on my phone", "phone"), add("p", "doorfine", "No password needed. With email, a company called Privy looks after your login and makes you a wallet. Only you can approve payments from it."), d3.oncancel = () => bad(closed()), d3.onclose = () => d3.remove(), d3.onclick = (e3) => {
+        e3.target === d3 && !d3.classList.contains("busy") && (d3.close(), bad(closed()));
+      }, document.body.append(d3), d3.showModal();
+    });
+  }
+  function hold() {
+    let d3 = document.querySelector("dialog.door"), fresh = !d3;
+    d3 ??= document.createElement("dialog"), d3.className = "door busy", d3.replaceChildren(), d3.oncancel = (e3) => e3.preventDefault(), d3.onclose = () => d3.remove();
+    let s3 = document.createElement("i"), h3 = document.createElement("h2");
+    return h3.textContent = "One moment\u2026", h3.setAttribute("role", "status"), d3.append(s3, h3), fresh && (document.body.append(d3), d3.showModal()), () => {
+      d3.open && d3.close();
+    };
+  }
+  var slow = (x3) => {
+    throw x3?.closed || x3?.code === 4001 ? x3 : (console.warn("Sign-in:", x3?.message ?? x3), Object.assign(new Error("signin"), { signin: !0 }));
+  };
+  async function enter(l3) {
+    let pick = l3.email ? returning || byEmail() ? "email" : await ask(l3) : own() ? "wallet" : "phone";
+    if (pick === "wallet") return own();
+    let done = hold();
+    try {
+      let kit = await load2();
+      if (pick === "phone") return await kit.phone(l3, done);
+      try {
+        sessionStorage.setItem("door.hash", location.hash);
+      } catch {
+      }
+      return note("email"), await kit.email(l3, returning, done);
+    } catch (x3) {
+      return pick === "email" && note(), slow(x3);
+    } finally {
+      done();
+    }
+  }
+
   // src/main.tsx
-  var LEAST = 500, WHY = { shape: "That isn't a full wallet address. It starts with 0x and has 42 characters.", typo: "One of the letters is wrong. Copy the address again rather than typing it.", zero: "That address belongs to nobody. Money sent there is lost." }, qty = (n2) => n2 >= 1e3 ? Math.floor(n2).toLocaleString("en-US") : n2 >= 1 ? (Math.floor(n2 * 100) / 100).toString() : n2 < 1e-4 ? "under 0.0001" : (Math.floor(n2 * 1e4) / 1e4).toString(), tagsOf = (x3) => x3.items.slice(0, 4).map((i3) => ({ name: i3.name, value: i3.cents === null ? qty(i3.amount) : usd(i3.cents) })), when = (t3) => new Date(t3).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" }), wallet = () => window.ethereum, watcher = (me) => new Mover(me, { request: async () => {
+  var LEAST = 500, WHY = { shape: "That isn't a full wallet address. It starts with 0x and has 42 characters.", typo: "One of the letters is wrong. Copy the address again rather than typing it.", zero: "That address belongs to nobody. Money sent there is lost." }, qty = (n2) => n2 >= 1e3 ? Math.floor(n2).toLocaleString("en-US") : n2 >= 1 ? (Math.floor(n2 * 100) / 100).toString() : n2 < 1e-4 ? "under 0.0001" : (Math.floor(n2 * 1e4) / 1e4).toString(), tagsOf = (x3) => x3.items.slice(0, 4).map((i3) => ({ name: i3.name, value: i3.cents === null ? qty(i3.amount) : usd(i3.cents) })), when = (t3) => new Date(t3).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" }), held, wallet = async () => held ??= await enter({ chain: 56, rpc: "https://bsc-dataseed.bnbchain.org", color: "#0f7a55", dark: !1, email: !1, title: "", line: "" }), watcher = (me) => new Mover(me, { request: async () => {
     throw new Say("No wallet");
   } }), Title = ({ children }) => {
     let r3 = _2(null);
@@ -1904,16 +1970,14 @@
     return /* @__PURE__ */ k("form", { onSubmit: (e3) => {
       e3.preventDefault(), go(v3);
     }, noValidate: !0 }, /* @__PURE__ */ k("button", { type: "button", class: "btn big", disabled: busy, onClick: async () => {
-      if (busy) return;
-      let eth = wallet();
-      if (!eth) return setErr("We can't find a wallet in this browser. Paste the address instead.");
-      try {
-        let [a3] = await eth.request({ method: "eth_requestAccounts" });
-        if (!a3) throw new Say("Your wallet didn't share an address.");
-        alive.current && (set(a3), go(a3));
-      } catch (e3) {
-        alive.current && setErr(excuse(e3).replace(" Nothing has moved.", ""));
-      }
+      if (!busy)
+        try {
+          let eth = await wallet(), [a3] = await eth.request({ method: "eth_requestAccounts" });
+          if (!a3) throw new Say("Your wallet didn't share an address.");
+          alive.current && (set(a3), go(a3));
+        } catch (e3) {
+          alive.current && setErr(excuse(e3).replace(" Nothing has moved.", ""));
+        }
     } }, busy ? "Peeking\u2026" : "Use my wallet"), /* @__PURE__ */ k("p", { class: "or" }, "or paste an address"), /* @__PURE__ */ k("label", { for: "a" }, "Wallet address"), /* @__PURE__ */ k("input", { id: "a", value: v3, onInput: (e3) => {
       set(e3.currentTarget.value), setErr("");
     }, placeholder: "0x", autocomplete: "off", autocapitalize: "off", spellcheck: !1, maxLength: 60, "aria-invalid": !!err, "aria-describedby": "err" }), /* @__PURE__ */ k("p", { id: "err", class: "err", role: "alert" }, err), /* @__PURE__ */ k("button", { class: "btn ghost", disabled: busy }, "Look inside"));
@@ -1951,7 +2015,7 @@
       if (!busy) {
         setBusy(what), setErr("");
         try {
-          m3.current ??= await Mover.connect(wallet(), now.current.old), await f3(m3.current);
+          m3.current ??= await Mover.connect(await wallet(), now.current.old), await f3(m3.current);
         } catch (e3) {
           alive.current && setErr(excuse(e3));
         }
@@ -2078,7 +2142,7 @@
       if (!busy) {
         setBusy(!0), setErr("");
         try {
-          let m3 = await Mover.connect(wallet(), null), b = Number(await m3.balance() / CENT);
+          let m3 = await Mover.connect(await wallet(), null), b = Number(await m3.balance() / CENT);
           b < LEAST ? setErr(b < 5 ? "There's nothing in this wallet's private balance." : `There's ${usd(b)} there, too little to split into boxes.`) : (setInside({ a: m3.me, cents: b }), set(2));
         } catch (e3) {
           setErr(excuse(e3));
@@ -2089,7 +2153,7 @@
     return step === 1 && !x3 ? /* @__PURE__ */ k(Shell, { key: "1", step: 1, art: /* @__PURE__ */ k(Yard, { state: "shut" }) }, /* @__PURE__ */ k(Title, null, "Which wallet do people know?"), /* @__PURE__ */ k("p", { class: "lead" }, "The one your friends, your ex and that one group chat have. Let's see what they see."), /* @__PURE__ */ k(Field, { onGood: (a3, h3) => {
       if (h3.contract) return "That's an app, not a person's wallet.";
       setOld({ a: a3, x: h3 });
-    } }), /* @__PURE__ */ k("p", { class: "fine" }, "Just looking. We only read what's already public, by asking a BNB Chain server, and we don't save it."), /* @__PURE__ */ k("h2", null, "Already mid-move?"), /* @__PURE__ */ k("p", null, "New phone? New browser? Your old wallet still opens the van."), /* @__PURE__ */ k("p", { class: "err", role: "alert" }, err), /* @__PURE__ */ k("button", { class: "btn", disabled: busy, onClick: find }, busy ? "Check your wallet\u2026" : "Find my money")) : step === 1 && x3 ? /* @__PURE__ */ k(Shell, { key: "1b", step: 1, art: /* @__PURE__ */ k(Yard, { tags, state: "open" }) }, /* @__PURE__ */ k(Title, null, x3.items.length ? `Strangers can see ${usd(x3.cents)}` : "Nobody's home"), /* @__PURE__ */ k("ul", { class: "list" }, x3.items.map((i3) => /* @__PURE__ */ k("li", null, /* @__PURE__ */ k("b", null, i3.name), /* @__PURE__ */ k("span", null, qty(i3.amount)), /* @__PURE__ */ k("span", null, i3.cents === null ? "No price" : usd(i3.cents))))), /* @__PURE__ */ k("p", null, x3.sent ? `It has sent ${x3.sent.toLocaleString("en-US")} transactions. Anyone can read all of them.` : "It has never sent anything."), !!x3.doors.length && /* @__PURE__ */ k($, null, /* @__PURE__ */ k("h2", null, "You left some doors open"), /* @__PURE__ */ k("p", null, "These apps can take coins from this wallet whenever they like. You said yes once and it stuck."), /* @__PURE__ */ k("ul", { class: "list" }, x3.doors.map((d3) => /* @__PURE__ */ k("li", null, /* @__PURE__ */ k("b", null, d3.app), /* @__PURE__ */ k("span", null, "can take your ", d3.token))))), /* @__PURE__ */ k("p", { class: "fine" }, "We checked the seven most common coins and four popular apps. There could be more."), have < LEAST && /* @__PURE__ */ k("p", { class: "top" }, "We move USDT, and you've got ", usd(have), " of it here. Plan your move now and top up before you pay."), /* @__PURE__ */ k("button", { class: "btn big", onClick: () => set(2) }, "Move out"), /* @__PURE__ */ k("button", { class: "plain", onClick: () => setOld(null) }, "Look at another")) : step === 2 ? /* @__PURE__ */ k(Shell, { key: "2", step: 2, art: /* @__PURE__ */ k(Yard, { tags, state: x3 ? "open" : "shut" }) }, /* @__PURE__ */ k(Title, null, "Where to?"), /* @__PURE__ */ k("p", { class: "lead" }, inside ? `Found it! ${usd(inside.cents)} is still in the van. If you already sent boxes to a new wallet, use the same one.` : "You need a brand new wallet that nobody has seen. Got one? Paste its address."), /* @__PURE__ */ k(NewHome, { old: me, found: !!inside, done: (a3) => {
+    } }), /* @__PURE__ */ k("p", { class: "fine" }, "Just looking. We only read what's already public, by asking a BNB Chain server, and we don't save it. If your wallet is on your phone, Privy and WalletConnect help it connect, so they see that address too."), /* @__PURE__ */ k("h2", null, "Already mid-move?"), /* @__PURE__ */ k("p", null, "New phone? New browser? Your old wallet still opens the van."), /* @__PURE__ */ k("p", { class: "err", role: "alert" }, err), /* @__PURE__ */ k("button", { class: "btn", disabled: busy, onClick: find }, busy ? "Check your wallet\u2026" : "Find my money")) : step === 1 && x3 ? /* @__PURE__ */ k(Shell, { key: "1b", step: 1, art: /* @__PURE__ */ k(Yard, { tags, state: "open" }) }, /* @__PURE__ */ k(Title, null, x3.items.length ? `Strangers can see ${usd(x3.cents)}` : "Nobody's home"), /* @__PURE__ */ k("ul", { class: "list" }, x3.items.map((i3) => /* @__PURE__ */ k("li", null, /* @__PURE__ */ k("b", null, i3.name), /* @__PURE__ */ k("span", null, qty(i3.amount)), /* @__PURE__ */ k("span", null, i3.cents === null ? "No price" : usd(i3.cents))))), /* @__PURE__ */ k("p", null, x3.sent ? `It has sent ${x3.sent.toLocaleString("en-US")} transactions. Anyone can read all of them.` : "It has never sent anything."), !!x3.doors.length && /* @__PURE__ */ k($, null, /* @__PURE__ */ k("h2", null, "You left some doors open"), /* @__PURE__ */ k("p", null, "These apps can take coins from this wallet whenever they like. You said yes once and it stuck."), /* @__PURE__ */ k("ul", { class: "list" }, x3.doors.map((d3) => /* @__PURE__ */ k("li", null, /* @__PURE__ */ k("b", null, d3.app), /* @__PURE__ */ k("span", null, "can take your ", d3.token))))), /* @__PURE__ */ k("p", { class: "fine" }, "We checked the seven most common coins and four popular apps. There could be more."), have < LEAST && /* @__PURE__ */ k("p", { class: "top" }, "We move USDT, and you've got ", usd(have), " of it here. Plan your move now and top up before you pay."), /* @__PURE__ */ k("button", { class: "btn big", onClick: () => set(2) }, "Move out"), /* @__PURE__ */ k("button", { class: "plain", onClick: () => setOld(null) }, "Look at another")) : step === 2 ? /* @__PURE__ */ k(Shell, { key: "2", step: 2, art: /* @__PURE__ */ k(Yard, { tags, state: x3 ? "open" : "shut" }) }, /* @__PURE__ */ k(Title, null, "Where to?"), /* @__PURE__ */ k("p", { class: "lead" }, inside ? `Found it! ${usd(inside.cents)} is still in the van. If you already sent boxes to a new wallet, use the same one.` : "You need a brand new wallet that nobody has seen. Got one? Paste its address."), /* @__PURE__ */ k(NewHome, { old: me, found: !!inside, done: (a3) => {
       setDest(a3), set(3);
     } })) : /* @__PURE__ */ k(Shell, { key: "3", step: 3, art: /* @__PURE__ */ k(Yard, { tags, state: x3 ? "packed" : "shut" }) }, /* @__PURE__ */ k(Planner, { have, inside: !!inside, fees: !inside?.again, go }));
   }

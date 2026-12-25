@@ -52,3 +52,10 @@ label{display:block;font-weight:700;margin-bottom:8px}input{width:100%;border:3p
  .p-street .say,.p-guess .say{top:92px}.pick button{padding:10px 14px;font-size:16px;white-space:nowrap}.cargo li{gap:12px}.cargo li b{flex:0 0 5.2em}.cargo li span{white-space:nowrap}
  .desk{display:flex;flex-direction:column}.side{order:-1;position:static;height:auto}.yard{padding:26px 0 24px}.yard .house{zoom:.42}.work{padding-top:28px}.plain{margin-left:8px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important;transition-delay:0s!important}}
+
+/* the front door */
+.door{border:0;padding:34px 30px 26px;width:min(430px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;background:#fff;color:#1f1838;border-radius:26px;text-align:left}.door::backdrop{background:rgba(15,12,40,.62)}.door[open]{animation:doorin .28s cubic-bezier(.23,1,.32,1)}@keyframes doorin{from{opacity:0;transform:translateY(18px)}}
+.door h2{font-size:clamp(28px,6vw,36px);line-height:1.05;margin:0 34px 10px 0;text-wrap:balance}.door p{margin:0 0 22px;font-size:18px;line-height:1.4}.door .btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:58px;font-size:18px;margin:0 0 12px}.doorwallet.btn{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.doorx{position:absolute;right:14px;top:14px;width:44px;height:44px;border:0;background:none;font-size:30px;line-height:1;cursor:pointer;color:inherit}.doorphone{display:block;margin:2px auto 6px;background:none;border:0;min-height:44px;font-weight:600;text-decoration:underline;text-underline-offset:4px;cursor:pointer;color:inherit;font-size:16px}.door p.doorfine{font-size:14.5px;line-height:1.45;margin:12px 0 0;opacity:.78}
+.door{color:var(--ink)}
+.door.busy{display:flex;align-items:center;gap:18px;padding:30px}.door.busy h2{margin:0;font-size:26px}.door.busy i{flex:none;width:34px;height:34px;border-radius:50%;border:5px solid currentColor;border-right-color:transparent;animation:doorspin .8s linear infinite}@keyframes doorspin{to{transform:rotate(1turn)}}
