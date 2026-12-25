@@ -39,12 +39,13 @@ const DO = {
     const j = await near("submit-intent", { type: "swap_transfer", signedData: { standard: "erc191", payload, signature } }); return { ok: typeof j.intentHash === "string" };
   },
   async status(b) { only(b, ["ticket"]); const j = await near("status?depositAddress=" + ticket(b.ticket)); return { status: String(j.status).slice(0, 30) }; },
-  // NEAR's current one-time code, needed to sign in. Read from an unpaid quote for a published test address.
+  // NEAR's current one-time code, needed to sign in. The sign-in uses the public contract's code, so it's read from an
+  // unpaid public quote for a published test address.
   async salt(b) {
     only(b, []); if (salt && Date.now() - saltAt < 300000) return { salt };
-    const t = "0x5aaeb6053f3e94c9b9a09f33669435e7ef1beaed", q = await quote({ ...inside(t), swapType: "EXACT_INPUT", amount: String(GAS), recipientType: "DESTINATION_CHAIN", recipient: t });
-    const j = await near("generate-intent", { type: "swap_transfer", standard: "erc191", signerId: t, depositAddress: ticket(q.quote.depositAddress) }), n = Buffer.from(JSON.parse(j.intent.payload).nonce, "base64");
-    if (n.length !== 32 || n.subarray(0, 5).toString("hex") !== "5628f6c600") throw new Say("unreachable", 502);
+    const t = "0x5aaeb6053f3e94c9b9a09f33669435e7ef1beaed", q = await quote({ swapType: "EXACT_INPUT", amount: String(GAS), depositType: "INTENTS", refundType: "INTENTS", refundTo: t, recipientType: "DESTINATION_CHAIN", recipient: t, confidentiality: "public", life: DAY / 24 });
+    const j = await near("generate-intent", { type: "swap_transfer", standard: "erc191", signerId: t, depositAddress: ticket(q.quote.depositAddress) }), p = JSON.parse(j.intent.payload), n = Buffer.from(p.nonce, "base64");
+    if (p.verifying_contract !== "intents.near" || n.length !== 32 || n.subarray(0, 5).toString("hex") !== "5628f6c600") throw new Say("unreachable", 502);
     salt = n.subarray(5, 9).toString("hex"); saltAt = Date.now(); return { salt };
   },
 };
