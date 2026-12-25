@@ -88,7 +88,7 @@ export class Mover {
   /** Pays the money into this wallet's own private balance. `save` runs before the wallet opens, so a closed tab can't lose track. */
   async payIn(cents: number, save: (t: Ticket) => void): Promise<string> {
     await this.chain(); await this.still(); const units = BigInt(cents) * CENT;
-    if (await this.read(USDT, "0x70a08231" + this.me.slice(2).padStart(64, "0")) < units) throw new Say("There isn't enough USDT in your old wallet.");
+    if (await this.read(USDT, "0x70a08231" + this.me.slice(2).padStart(64, "0")) < units) throw new Say("Your old wallet doesn't have enough USDT yet. Top it up on BNB Smart Chain (BEP20), then press this again.");
     const gas = 90_000n, price = BigInt(await this.eth.request({ method: "eth_gasPrice" })) * 11n / 10n, bnb = BigInt(await this.eth.request({ method: "eth_getBalance", params: [this.me, "latest"] }));
     if (bnb < gas * price) throw new Say("Your old wallet needs a little BNB for the network fee. A few cents is plenty.");
     const t = check(await this.ask("in", { old: this.me, amount: String(units) }), "in", this.me, this.me, units); await this.still(); save(t);
