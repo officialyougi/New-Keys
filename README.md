@@ -1,6 +1,6 @@
 # New Keys
 
-Move house, not just money. If people know your wallet, they can see everything in it. New Keys shows you what they see, then moves you to a wallet they don't know.
+Move out without telling anyone. If people know your wallet, they can see everything in it. New Keys shows you what they see, then moves you to a wallet they don't know.
 
 ## How a move works
 
@@ -21,7 +21,7 @@ Only you. We hold no keys and no funds. Before your wallet opens, the page check
 
 `api/near.js` is the only server code. It adds the partner key to a few exact requests, and refuses everything else. It keeps and logs nothing.
 
-## What moving can't do
+## What we can't hide
 
 - The old wallet stays public, and people can see money leave it and enter NEAR Intents.
 - NEAR Intents can see both ends of a move. Our server passes the request along, so it handles both addresses too.
@@ -29,7 +29,7 @@ Only you. We hold no keys and no funds. Before your wallet opens, the page check
 - The plan beats three common tricks. An expert has more, and few users make anyone easier to find.
 - This browser remembers both wallets until you press "Forget it on this device".
 
-New Keys hasn't been audited. It moves $10 to $500 of USDT at a time on BNB Smart Chain.
+New Keys moves $10 to $500 of USDT at a time on BNB Smart Chain.
 
 ## Run it
 
