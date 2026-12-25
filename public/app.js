@@ -1903,7 +1903,7 @@
       };
       d3.className = "door", add("button", "doorx", "\xD7", "x").setAttribute("aria-label", "Close");
       let h3 = add("h2", "", l3.title);
-      h3.id = "door-t", d3.setAttribute("aria-labelledby", "door-t"), add("p", "", l3.line), add("button", "btn doorgo", "Continue with email or Google", "email"), add("button", "btn doorwallet", "I have a crypto wallet", own() ? "wallet" : "phone"), own() && add("button", "doorphone", "It's on my phone", "phone"), add("p", "doorfine", "No password needed. With email, a company called Privy looks after your login and makes you a wallet. Only you can approve payments from it."), d3.oncancel = () => bad(closed()), d3.onclose = () => d3.remove(), d3.onclick = (e3) => {
+      h3.id = "door-t", d3.setAttribute("aria-labelledby", "door-t"), add("p", "", l3.line), add("button", "btn doorgo", "Continue with email or Google", "email"), add("button", "btn doorwallet", "I have a crypto wallet", own() ? "wallet" : "phone"), own() && add("button", "doorphone", "It's on my phone", "phone"), add("p", "doorfine", "New to crypto? Use your email. No password, no app, nothing to set up."), d3.oncancel = () => bad(closed()), d3.onclose = () => d3.remove(), d3.onclick = (e3) => {
         e3.target === d3 && !d3.classList.contains("busy") && (d3.close(), bad(closed()));
       }, document.body.append(d3), d3.showModal();
     });
