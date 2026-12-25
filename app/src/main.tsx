@@ -1,3 +1,4 @@
+import { Logo } from "./logo";
 import { h, render, Fragment, type ComponentChildren } from "preact"; import { useEffect, useLayoutEffect, useRef, useState } from "preact/hooks";
 import { Landing, usd } from "./landing"; import { House as Art, Van, type Tag } from "./art"; import { checkAddress, plan, same, snoop, withGas, type Move, type Plan } from "./move"; import { look, type House } from "./look";
 import { brief, CENT, excuse, GAS, Mover, MOST, Say, type Eth } from "./mover"; import { forget, load, reminders, save, type Box, type Rec } from "./record"; import { enter } from "./signin/door";
@@ -10,7 +11,7 @@ let held: Eth | undefined; const wallet = async () => held ??= await enter({ cha
 const watcher = (me: string) => new Mover(me, { request: async () => { throw new Say("No wallet"); } });
 const Title = ({ children }: { children: ComponentChildren }) => { const r = useRef<HTMLHeadingElement>(null); useLayoutEffect(() => { r.current?.focus({ preventScroll: true }); scrollTo(0, 0); }, []); return <h1 ref={r} tabIndex={-1}>{children}</h1>; };
 const STEPS = ["Peek", "New home", "Boxes", "Move"];
-const Shell = ({ step, art, children }: { step: number; art: ComponentChildren; children: ComponentChildren }) => <div class="app"><header class="bar"><a class="logo" href="#">New Keys</a><ol class="steps" aria-label="Your move">{STEPS.map((n, i) => <li class={i + 1 < step ? "past" : i + 1 === step ? "now" : ""} aria-current={i + 1 === step ? "step" : undefined}><i>{i + 1 < step ? "✓" : i + 1}</i><span>{n}</span></li>)}</ol></header><main class="desk"><div class="work">{children}</div><div class="side">{art}</div></main></div>;
+const Shell = ({ step, art, children }: { step: number; art: ComponentChildren; children: ComponentChildren }) => <div class="app"><header class="bar"><a class="logo" href="#"><Logo /></a><ol class="steps" aria-label="Your move">{STEPS.map((n, i) => <li class={i + 1 < step ? "past" : i + 1 === step ? "now" : ""} aria-current={i + 1 === step ? "step" : undefined}><i>{i + 1 < step ? "✓" : i + 1}</i><span>{n}</span></li>)}</ol></header><main class="desk"><div class="work">{children}</div><div class="side">{art}</div></main></div>;
 const Yard = ({ tags = [], state, van }: { tags?: Tag[]; state: "shut" | "open" | "packed" | "empty"; van?: boolean }) => <div class="yard"><Art tags={tags} state={state} />{van && <div class="parked"><Van /></div>}</div>;
 
 function Field({ onGood }: { onGood: (a: string, x: House) => string | void }) {

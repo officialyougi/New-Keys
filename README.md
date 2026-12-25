@@ -1,3 +1,5 @@
+![New-Keys](app/brand/share.png)
+
 # New Keys
 
 Move out without telling anyone. If people know your wallet, they can see everything in it. New Keys shows you what they see, then moves you to a wallet they don't know.

@@ -1,3 +1,4 @@
+import { Logo } from "./logo";
 import { h, Fragment } from "preact"; import { useEffect, useRef, useState } from "preact/hooks";
 import { Box, House, Hills, Small, Van, type Tag } from "./art"; import { HOUR, plan, random } from "./move";
 export const EXAMPLE: Tag[] = [{ name: "USDT", value: "$3,100" }, { name: "BNB", value: "$1,210" }, { name: "ETH", value: "$402" }, { name: "CAKE", value: "$100" }];
@@ -17,7 +18,7 @@ export function Landing({ go }: { go: () => void }) {
   const won = pick === home.current, [t, p, b] = ph === "guess" ? (won ? ["Okay, lucky", `That was 1 in ${N}. A snoop has to guess too.`, "Move my money"] : ["Nope!", `Yours has the lights on. You live there and even you couldn't tell.`, "Move my money"]) : SAY[ph];
   const next = () => { if (ph === "shut") set("open"); else if (ph === "open") set("packed"); else if (ph === "packed") set("drive"); else if (ph === "guess") go(); };
   const street = ph === "street" || ph === "guess";
-  return <><header class="bar"><a class="logo" href="#">New Keys</a><button class="btn small" onClick={go}>Move my money</button></header>
+  return <><header class="bar"><a class="logo" href="#"><Logo /></a><button class="btn small" onClick={go}>Move my money</button></header>
     <main><section class={"stage p-" + ph}><Hills />
       <div class="say"><h1 ref={head} tabIndex={-1}>{t}</h1><p>{p}</p>{b && <button class="btn big" onClick={next}>{b}</button>}{ph === "guess" && <button class="plain" onClick={() => { home.current = Math.floor(random() * N); setPick(-1); set("shut"); }}>Start again</button>}</div>
       {!street && <div class="plot"><House tags={EXAMPLE} state={ph === "shut" ? "shut" : ph === "open" ? "open" : ph === "packed" ? "packed" : "empty"} /></div>}
